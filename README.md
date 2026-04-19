@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**roninhack/roninhack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack & Systems Engineer | AI/ML | JS/TS, Python, Rust, C/C++ | CUDA/OpenCL
 
-Here are some ideas to get you started:
+Designing and building high-performance, scalable systems across web, mobile, and desktop platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Languages: JavaScript, TypeScript, Python, Rust, Java, PHP, C, C++, CUDA, OpenCL  
+• Runtimes: Node.js, Deno, Bun  
+• Platforms: Web, Android, iOS (Expo), Electron  
+• Frameworks & Tools: Modern JS/TS frameworks (React, Next.js), Vite  
+
+• AI/ML: AI pipelines, RAG systems, model fine-tuning, data processing  
+• Systems: backend architecture, performance optimization, low-level programming  
+• Security: reverse engineering, cybersecurity fundamentals  
+
+Creative:
+• Graphic Design (Vector & Pixel)  
+• 3D Product Design  
